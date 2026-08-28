@@ -32,3 +32,6 @@ npm-debug.log*
 # Django static/media
 staticfiles/
 media/
+
+# Prevent env example from being committed
+.env.example
