@@ -1,0 +1,17 @@
+﻿{
+  "name": "ai-healthcare-appointment-queue-system",
+  "version": "1.0.0",
+  "description": "AI-Based Healthcare Appointment and Queue Optimization System",
+  "private": true,
+  "scripts": {
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install:frontend": "cd frontend && npm install",
+    "test": "cd frontend && npm test"
+  },
+  "workspaces": ["frontend"],
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
