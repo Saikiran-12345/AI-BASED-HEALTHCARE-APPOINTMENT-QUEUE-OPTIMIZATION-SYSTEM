@@ -1,0 +1,1 @@
+﻿# Add billing automation notes  This document captures a proposed change for the healthcare appointment and queue optimization system.  - Feature focus: Add billing automation notes - Scope: This PR documents improved billing automation expectations and tracking. 
