@@ -1,0 +1,1 @@
+﻿# Add feedback tracking summary  This document captures a proposed change for the healthcare appointment and queue optimization system.  - Feature focus: Add feedback tracking summary - Scope: This PR adds a feedback tracking summary for service quality monitoring. 
