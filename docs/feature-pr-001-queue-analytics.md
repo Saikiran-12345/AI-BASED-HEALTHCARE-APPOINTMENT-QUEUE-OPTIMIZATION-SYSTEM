@@ -1,0 +1,1 @@
+﻿# Add queue analytics overview  This document captures a proposed change for the healthcare appointment and queue optimization system.  - Feature focus: Add queue analytics overview - Scope: This PR adds a queue analytics overview document for the healthcare appointment system. 
