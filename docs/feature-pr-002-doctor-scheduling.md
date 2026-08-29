@@ -1,0 +1,1 @@
+﻿# Add doctor scheduling notes  This document captures a proposed change for the healthcare appointment and queue optimization system.  - Feature focus: Add doctor scheduling notes - Scope: This PR documents scheduling workflow improvements for doctors and departments. 
