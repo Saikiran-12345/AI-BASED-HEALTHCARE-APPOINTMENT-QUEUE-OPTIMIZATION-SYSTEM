@@ -1,0 +1,1 @@
+﻿# Add patient check-in workflow  This document captures a proposed change for the healthcare appointment and queue optimization system.  - Feature focus: Add patient check-in workflow - Scope: This PR describes the patient check-in workflow and patient experience journey. 
